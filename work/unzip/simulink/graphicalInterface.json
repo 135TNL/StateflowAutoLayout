@@ -1,0 +1,23 @@
+{
+    "GraphicalInterface":{
+        "PreCompExecutionDomainType":"Unset",
+        "RootInports":[
+            {
+                "Name":"EASEn_Cmd",
+                "SampleTime":"-1"
+            },
+            {
+                "Name":"EvpTemp",
+                "SampleTime":"-1"
+            }
+        ],
+        "RootOutports":[
+            {
+                "Name":"EASTargSpd_Req",
+                "SignalName":"EASTargSpd_Req"
+            }
+        ],
+        "SimulinkSubDomainType":"Simulink",
+        "SolverName":"VariableStepAuto"
+    }
+}

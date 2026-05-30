@@ -1,0 +1,39 @@
+digraph G {
+  rankdir=LR;
+  forcelabels=true;
+  splines=polyline;
+  ranksep=4.18;
+  nodesep=1.06;
+  node [fontname="Helvetica", fontsize=10];
+  edge [fontname="Helvetica", fontsize=8];
+
+  "__initial__" [shape=point, width=0.1, height=0.1];
+
+  "State2" [shape=box, style=rounded, style=filled, fillcolor=lightblue, label="State2\nentry: EASTargSpd_Req = 2000", width=1.5972, height=0.7409, fixedsize=true, fontsize=9];
+  "Initial" [shape=box, style=rounded, style=filled, fillcolor=lightblue, label="Initial\nentry: EASTargSpd_Req = 0", width=1.4583, height=1.0139, fixedsize=true, fontsize=9];
+  "State4" [shape=box, style=rounded, style=filled, fillcolor=lightblue, label="State4\nentry: EASTargSpd_Req = 0", width=1.5972, height=1.0191, fixedsize=true, fontsize=9];
+  "State3" [shape=box, style=rounded, style=filled, fillcolor=lightblue, label="State3\nentry: EASTargSpd_Req = 1500", width=1.5972, height=0.8542, fixedsize=true, fontsize=9];
+  "State1" [shape=box, style=rounded, style=filled, fillcolor=lightblue, label="State1\nentry: EASTargSpd_Req = 2700", width=1.5972, height=1.0069, fixedsize=true, fontsize=9];
+  "J32" [shape=circle, style=filled, fillcolor=white, label="J32", width=0.1458, height=0.1458, fixedsize=true];
+  "J14" [shape=circle, style=filled, fillcolor=white, label="J14", width=0.1458, height=0.1458, fixedsize=true];
+  "J20" [shape=circle, style=filled, fillcolor=white, label="J20", width=0.1458, height=0.1458, fixedsize=true];
+  "J6" [shape=circle, style=filled, fillcolor=white, label="J6", width=0.1458, height=0.1458, fixedsize=true];
+  "J21" [shape=circle, style=filled, fillcolor=white, label="J21", width=0.1458, height=0.1458, fixedsize=true];
+
+  "__initial__" -> "Initial" [xlabel="1"];
+  "State1" -> "J32" [xlabel="2"];
+  "J14" -> "State2" [xlabel="1\n[EASEn_Cmd==1&&EvpTemp>3&&EvpTemp<=8]"];
+  "J6" -> "J14" [xlabel="2"];
+  "J14" -> "J20" [xlabel="2"];
+  "State3" -> "State2" [xlabel="2\n[EASEn_Cmd==1&&EvpTemp>=6]"];
+  "State2" -> "State3" [xlabel="1\n[EASEn_Cmd==1&&EvpTemp<=3]"];
+  "State2" -> "State1" [xlabel="2\n[EASEn_Cmd==1&&EvpTemp>=11]"];
+  "State1" -> "State2" [xlabel="1\n[EASEn_Cmd==1&&EvpTemp<=8]"];
+  "Initial" -> "J6" [xlabel="1"];
+  "J20" -> "J21" [xlabel="2"];
+  "J20" -> "State3" [xlabel="1\n[EASEn_Cmd==1&&EvpTemp>1&&EvpTemp<=3]"];
+  "J6" -> "State1" [xlabel="1\n[EASEn_Cmd==1&&EvpTemp>8]"];
+  "J21" -> "State4" [xlabel="1\n[EASEn_Cmd==0||EvpTemp<1]"];
+  "State3" -> "State4" [xlabel="1\n[EASEn_Cmd==0||EvpTemp<=1]"];
+  "State4" -> "State3" [xlabel="1\n[EASEn_Cmd==1&&EvpTemp>=3]"];
+}

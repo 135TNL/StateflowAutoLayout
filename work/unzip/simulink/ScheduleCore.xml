@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sltp_graph version="1.1" packageUris="http://schema.mathworks.com/mf0/sltp_mm/R2024b_202402211119">
+  <sltp.mm.core.Context type="sltp.mm.core.Context" uuid="ef830915-66a4-42c1-8932-d7afc600cdcc">
+    <globalData type="sltp.mm.core.GlobalData" uuid="c555d22f-8cac-4e06-b8d7-8f9668ffab3c">
+      <dataName>portEASEn_Cmd</dataName>
+      <type>RootInport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="78c395f2-b0a6-4a3f-a4c7-62fd5ab97b7a">
+      <dataName>portEASTargSpd_Req</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="6a05ce1f-bf03-4827-857e-e4fae6d2e453">
+      <dataName>portEvpTemp</dataName>
+      <type>RootInport</type>
+    </globalData>
+    <priorityDirection>HighNumberLast</priorityDirection>
+    <defaultEventBehavior type="sltp.mm.core.EventBehavior" uuid="e5efb46e-4363-439f-b298-659524c81b87"/>
+    <editorState type="sltp.mm.core.EditorState" uuid="3dc35f0d-0791-495c-b594-1fc8dbc24196">
+      <isSynchronized>true</isSynchronized>
+      <panelState type="sltp.mm.core.EditorPanelState" uuid="61046dd8-4fff-43d5-8582-bd47e8c482e1"/>
+    </editorState>
+    <rootTask type="sltp.mm.core.Task" uuid="cb769500-a7a8-4295-94b4-c0b14e163c89">
+      <context type="sltp.mm.core.Context" uuid="ef830915-66a4-42c1-8932-d7afc600cdcc"/>
+      <explicit>false</explicit>
+      <name>Default</name>
+      <priority>-2147483648</priority>
+      <subgraph type="sltp.mm.core.Graph" uuid="091d00dc-a3ca-4cb8-8d2d-089f9c74f200">
+        <tasks type="sltp.mm.core.Task" uuid="c29362dd-a07d-4c77-8f1d-655b7e8e963a">
+          <baseTask>true</baseTask>
+          <context type="sltp.mm.core.Context" uuid="ef830915-66a4-42c1-8932-d7afc600cdcc"/>
+          <explicit>false</explicit>
+          <id>1</id>
+          <isTimed>true</isTimed>
+          <name>Cont</name>
+          <priority>40</priority>
+          <rates type="sltp.mm.core.Rate" uuid="203ca701-5fc2-44f9-8f9b-884d752bcd13">
+            <annotation>Cont</annotation>
+            <color>255</color>
+            <hasBlocks>true</hasBlocks>
+            <identifier>Continuous00</identifier>
+            <rateIndex>0</rateIndex>
+            <rateSpec type="sltp.mm.core.RateSpec">
+              <period>0.0</period>
+            </rateSpec>
+            <sti>0</sti>
+          </rates>
+          <rates type="sltp.mm.core.Rate" uuid="ba0ae2b3-0bfb-4a1b-95c9-90dc80a223fa">
+            <annotation>FiM</annotation>
+            <color>2105376255</color>
+            <hasBlocks>true</hasBlocks>
+            <rateIndex>1</rateIndex>
+            <rateSpec type="sltp.mm.core.RateSpec">
+              <offset>1.0</offset>
+              <period>0.0</period>
+            </rateSpec>
+            <sti>1</sti>
+          </rates>
+        </tasks>
+      </subgraph>
+    </rootTask>
+  </sltp.mm.core.Context>
+</sltp_graph>

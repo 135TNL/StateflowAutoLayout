@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sltp_editor version="1.1" packageUris="http://schema.mathworks.com/mf0/DiagramEditor/R2019a_20181107 http://schema.mathworks.com/mf0/SltpSyntax/R2024b_202402211148">
+  <sltp.mm.syntax.Context type="sltp.mm.syntax.Context" uuid="3e645b46-cba4-4c76-bc4c-6c4202bb16d9">
+    <globalData type="sltp.mm.syntax.GlobalData" uuid="89b3190e-989f-4315-b920-43854f6cf63f">
+      <dataName>portEASEn_Cmd</dataName>
+      <type>RootInport</type>
+    </globalData>
+    <globalData type="sltp.mm.syntax.GlobalData" uuid="a92962f9-3975-4133-8fa4-ae7d231954ef">
+      <dataName>portEASTargSpd_Req</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.syntax.GlobalData" uuid="0ee40da9-6aa0-4b2f-b144-8e2b7e7703f2">
+      <dataName>portEvpTemp</dataName>
+      <type>RootInport</type>
+    </globalData>
+    <rootGraph type="sltp.mm.syntax.Graph" uuid="1e05ffed-81d8-4653-b005-a2443f4ff85c">
+      <children type="sltp.mm.syntax.Node" uuid="c263e4e1-fc04-436b-a075-d3a39021d3fc">
+        <priority>40</priority>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#000000</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>0</rate>
+          <title>Cont</title>
+        </rates>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#7d7d7d</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>[0, 1]</rate>
+          <title>FiM</title>
+        </rates>
+        <title>Cont</title>
+        <type>base</type>
+        <diagramElement type="diagram.editor.model.Entity" uuid="606c5530-0860-4add-9f61-a2761d71abe5"/>
+        <subgraph type="sltp.mm.syntax.Graph" uuid="2e770b08-b1b3-4475-beb5-866b3f9dacf3">
+          <title>Cont</title>
+          <diagramElement type="diagram.editor.model.Diagram" uuid="9b654c55-b38c-4060-b95d-85b00c7b90de"/>
+        </subgraph>
+      </children>
+      <title>Default</title>
+      <diagramElement type="diagram.editor.model.Diagram" uuid="e4108f9d-59f6-4d1e-a419-cca7df1a95cf"/>
+    </rootGraph>
+  </sltp.mm.syntax.Context>
+  <diagram.editor.model.Diagram type="diagram.editor.model.Diagram" uuid="e4108f9d-59f6-4d1e-a419-cca7df1a95cf">
+    <entities type="diagram.editor.model.Entity" uuid="606c5530-0860-4add-9f61-a2761d71abe5">
+      <position>0,0</position>
+      <size>0,0,0,0</size>
+      <syntaxElement type="sltp.mm.syntax.Node" uuid="c263e4e1-fc04-436b-a075-d3a39021d3fc"/>
+      <title>Cont</title>
+      <type>base</type>
+      <subDiagram type="diagram.editor.model.Diagram" uuid="9b654c55-b38c-4060-b95d-85b00c7b90de">
+        <position>0,0</position>
+        <syntaxElement type="sltp.mm.syntax.Graph" uuid="2e770b08-b1b3-4475-beb5-866b3f9dacf3"/>
+        <title>Cont</title>
+        <type>graph.Graph</type>
+      </subDiagram>
+    </entities>
+    <syntaxElement type="sltp.mm.syntax.Graph" uuid="1e05ffed-81d8-4653-b005-a2443f4ff85c"/>
+    <title>Default</title>
+    <type>graph.Graph</type>
+  </diagram.editor.model.Diagram>
+</sltp_editor>

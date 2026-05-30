@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -7, 1707, 913]</P>
+  <P Name="Open">on</P>
+  <P Name="SIDHighWatermark">115</P>
+  <Block BlockType="Inport" Name="EASEn_Cmd" SID="6::113">
+    <P Name="Position">[20, 101, 40, 119]</P>
+    <P Name="ZOrder">93</P>
+  </Block>
+  <Block BlockType="Inport" Name="EvpTemp" SID="6::114">
+    <P Name="Position">[20, 136, 40, 154]</P>
+    <P Name="ZOrder">94</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Demux" Name=" Demux " SID="6::110">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[270, 230, 320, 270]</P>
+    <P Name="ZOrder">90</P>
+    <P Name="Outputs">1</P>
+  </Block>
+  <Block BlockType="S-Function" Name=" SFunction " SID="6::109">
+    <P Name="Tag">Stateflow S-Function 3</P>
+    <PortCounts in="2" out="2"/>
+    <P Name="Position">[180, 100, 230, 160]</P>
+    <P Name="ZOrder">89</P>
+    <P Name="FunctionName">sf_sfun</P>
+    <P Name="PortCounts">[2 2]</P>
+    <P Name="SFunctionDeploymentMode">off</P>
+    <P Name="EnableBusSupport">on</P>
+    <P Name="SFcnIsStateOwnerBlock">off</P>
+    <PortProperties>
+      <Port Type="out" Index="2">
+        <P Name="Name">EASTargSpd_Req</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Terminator" Name=" Terminator " SID="6::111">
+    <P Name="Position">[460, 241, 480, 259]</P>
+    <P Name="ZOrder">91</P>
+  </Block>
+  <Block BlockType="Outport" Name="EASTargSpd_Req" SID="6::115">
+    <P Name="Position">[460, 101, 480, 119]</P>
+    <P Name="ZOrder">95</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">14</P>
+    <P Name="Src">6::113#out:1</P>
+    <P Name="Dst">6::109#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">15</P>
+    <P Name="Src">6::114#out:1</P>
+    <P Name="Dst">6::109#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">EASTargSpd_Req</P>
+    <P Name="ZOrder">16</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">6::109#out:2</P>
+    <P Name="Dst">6::115#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">17</P>
+    <P Name="Src">6::110#out:1</P>
+    <P Name="Dst">6::111#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">18</P>
+    <P Name="Src">6::109#out:1</P>
+    <P Name="Dst">6::110#in:1</P>
+  </Line>
+</System>

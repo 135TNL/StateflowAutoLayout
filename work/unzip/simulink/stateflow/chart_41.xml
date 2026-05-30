@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<chart id="41">
+      
+    <P Name="name">AC_sped_control</P>
+      
+    <P Name="windowPosition">[199.5 216.75 417 348.75]</P>
+      
+    <P Name="viewLimits">[0 0 3244.93 371.96]</P>
+      
+    <P Name="zoomFactor">1.667</P>
+      
+    <P Name="screen">[1 1 3200 1200 1.25]</P>
+      
+    <P Name="viewObj">41</P>
+      
+    <P Name="ssIdHighWaterMark">39</P>
+      
+    <P Name="decomposition">CLUSTER_CHART</P>
+      
+    <P Name="chartFileNumber">3</P>
+      
+    <P Name="allowGlobalAccessToExportedFunctions">0</P>
+      
+    <P Name="saturateOnIntegerOverflow">1</P>
+      
+    <P Name="userSpecifiedStateTransitionExecutionOrder">1</P>
+      
+    <P Name="disableImplicitCasting">1</P>
+      
+    <P Name="actionLanguage">2</P>
+      
+    <Children>
+            
+        <state SSID="16">
+                  
+            <P Name="labelString">State2
+en:
+EASTargSpd_Req=2000</P>
+                  
+            <P Name="position">[1942.27 135.44 153.33 71.13]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">OR_STATE</P>
+                  
+            <P Name="decomposition">CLUSTER_STATE</P>
+                
+        </state>
+            
+        <state SSID="4">
+                  
+            <P Name="labelString">Initial
+en:
+EASTargSpd_Req=0</P>
+                  
+            <P Name="position">[430.93 191.66 140.00 97.33]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">OR_STATE</P>
+                  
+            <P Name="decomposition">CLUSTER_STATE</P>
+                
+        </state>
+            
+        <state SSID="19">
+                  
+            <P Name="labelString">State4
+en:
+EASTargSpd_Req=0</P>
+                  
+            <P Name="position">[3051.60 122.08 153.33 97.83]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">OR_STATE</P>
+                  
+            <P Name="decomposition">CLUSTER_STATE</P>
+                
+        </state>
+            
+        <state SSID="18">
+                  
+            <P Name="labelString">State3
+en:
+EASTargSpd_Req=1500</P>
+                  
+            <P Name="position">[2496.93 130.00 153.33 82.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">OR_STATE</P>
+                  
+            <P Name="decomposition">CLUSTER_STATE</P>
+                
+        </state>
+            
+        <state SSID="8">
+                  
+            <P Name="labelString">State1
+en:
+EASTargSpd_Req=2700</P>
+                  
+            <P Name="position">[1387.60 113.34 153.33 96.66]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">OR_STATE</P>
+                  
+            <P Name="decomposition">CLUSTER_STATE</P>
+                
+        </state>
+            
+        <data SSID="1" name="EASEn_Cmd">
+                  
+            <P Name="scope">INPUT_DATA</P>
+                  
+            <props>
+                        
+                <array>
+                              
+                    <P Name="size">-1</P>
+                            
+                </array>
+                        
+                <type>
+                              
+                    <P Name="method">SF_INHERITED_TYPE</P>
+                              
+                    <P Name="primitive">SF_DOUBLE_TYPE</P>
+                              
+                    <P Name="isSigned">1</P>
+                              
+                    <P Name="wordLength">16</P>
+                            
+                </type>
+                        
+                <P Name="frame">SF_FRAME_INHERITED</P>
+                        
+                <unit>
+                              
+                    <P Name="name">inherit</P>
+                            
+                </unit>
+                      
+            </props>
+                  
+            <P Name="dataType">Inherit: Same as Simulink</P>
+                
+        </data>
+            
+        <data SSID="2" name="EvpTemp">
+                  
+            <P Name="scope">INPUT_DATA</P>
+                  
+            <props>
+                        
+                <array>
+                              
+                    <P Name="size">-1</P>
+                            
+                </array>
+                        
+                <type>
+                              
+                    <P Name="method">SF_INHERITED_TYPE</P>
+                              
+                    <P Name="primitive">SF_DOUBLE_TYPE</P>
+                              
+                    <P Name="isSigned">1</P>
+                              
+                    <P Name="wordLength">16</P>
+                            
+                </type>
+                        
+                <P Name="frame">SF_FRAME_INHERITED</P>
+                        
+                <unit>
+                              
+                    <P Name="name">inherit</P>
+                            
+                </unit>
+                      
+            </props>
+                  
+            <P Name="dataType">Inherit: Same as Simulink</P>
+                
+        </data>
+            
+        <data SSID="3" name="EASTargSpd_Req">
+                  
+            <P Name="scope">OUTPUT_DATA</P>
+                  
+            <props>
+                        
+                <array>
+                              
+                    <P Name="size">-1</P>
+                            
+                </array>
+                        
+                <type>
+                              
+                    <P Name="method">SF_INHERITED_TYPE</P>
+                              
+                    <P Name="primitive">SF_DOUBLE_TYPE</P>
+                              
+                    <P Name="isSigned">1</P>
+                              
+                    <P Name="wordLength">16</P>
+                            
+                </type>
+                        
+                <P Name="frame">SF_FRAME_NO</P>
+                        
+                <unit>
+                              
+                    <P Name="name">inherit</P>
+                            
+                </unit>
+                      
+            </props>
+                  
+            <P Name="dataType">Inherit: Same as Simulink</P>
+                
+        </data>
+            
+        <transition SSID="5">
+                  
+            <P Name="labelString"/>
+                  
+            <P Name="labelPosition">[215.58 242.33 30.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="intersection">[0 1.00 0.00 0 30.23 240.33 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">4</P>
+                        
+                <P Name="intersection">[4 -1.00 0.00 0.50 430.93 240.33 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[230.58 240.33]</P>
+                  
+            <P Name="dataLimits">[27.83 433.33 237.93 242.73]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="mode">MIRROR_SLIDE</P>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="39">
+                  
+            <P Name="labelString"/>
+                  
+            <P Name="labelPosition">[1764.41 75.00 30.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">8</P>
+                        
+                <P Name="intersection">[1 0.98 -0.18 1.00 1540.93 113.34 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">32</P>
+                        
+                <P Name="intersection">[4 -0.98 0.18 0.00 2012.04 28.24 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1776.49 70.79]</P>
+                  
+            <P Name="dataLimits">[1538.53 2014.44 25.84 115.74]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">2</P>
+                
+        </transition>
+            
+        <transition SSID="17">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&gt;3&amp;&amp;EvpTemp&lt;=8]</P>
+                  
+            <P Name="labelPosition">[1557.25 205.30 278.40 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">14</P>
+                        
+                <P Name="intersection">[2 0.97 -0.23 0.00 1471.09 316.08 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">16</P>
+                        
+                <P Name="intersection">[3 -0.97 0.23 0.00 1942.27 206.57 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1706.68 261.33]</P>
+                  
+            <P Name="dataLimits">[1468.69 1944.67 204.17 318.48]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="15">
+                  
+            <P Name="labelString"/>
+                  
+            <P Name="labelPosition">[1204.22 283.00 30.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">6</P>
+                        
+                <P Name="intersection">[2 0.99 0.16 0.00 986.18 241.43 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">14</P>
+                        
+                <P Name="intersection">[4 -0.99 -0.16 0.00 1457.36 316.56 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1221.77 279.00]</P>
+                  
+            <P Name="dataLimits">[983.78 1459.76 239.03 318.96]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">2</P>
+                
+        </transition>
+            
+        <transition SSID="22">
+                  
+            <P Name="labelString"/>
+                  
+            <P Name="labelPosition">[1726.60 291.66 30.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">14</P>
+                        
+                <P Name="intersection">[2 1.00 0.00 0.00 1471.27 317.66 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">20</P>
+                        
+                <P Name="intersection">[4 -1.00 0.00 0.00 2011.93 317.66 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1741.60 317.66]</P>
+                  
+            <P Name="dataLimits">[1468.87 2014.33 315.26 320.06]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">2</P>
+                
+        </transition>
+            
+        <transition SSID="30">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&gt;=6]</P>
+                  
+            <P Name="labelPosition">[2194.68 163.14 199.20 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">18</P>
+                        
+                <P Name="intersection">[4 -1.00 0.00 0.72 2496.93 189.00 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">16</P>
+                        
+                <P Name="intersection">[2 1.00 -0.00 0.75 2095.60 189.01 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2296.27 189.01]</P>
+                  
+            <P Name="dataLimits">[2093.20 2499.33 186.60 191.41]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">2</P>
+                
+        </transition>
+            
+        <transition SSID="27">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&lt;=3]</P>
+                  
+            <P Name="labelPosition">[2196.66 127.00 199.20 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">16</P>
+                        
+                <P Name="intersection">[2 1.00 -0.00 0.25 2095.60 153.01 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">18</P>
+                        
+                <P Name="intersection">[4 -1.00 0.00 0.28 2496.93 153.00 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2296.27 153.01]</P>
+                  
+            <P Name="dataLimits">[2093.20 2499.33 150.60 155.41]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="38">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&gt;=11]</P>
+                  
+            <P Name="labelPosition">[1638.78 119.95 206.40 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">16</P>
+                        
+                <P Name="intersection">[4 -1.00 -0.02 0.25 1942.27 153.01 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">8</P>
+                        
+                <P Name="intersection">[2 1.00 0.02 0.31 1540.93 143.67 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1741.60 148.34]</P>
+                  
+            <P Name="dataLimits">[1538.53 1944.67 141.27 155.41]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">2</P>
+                
+        </transition>
+            
+        <transition SSID="37">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&lt;=8]</P>
+                  
+            <P Name="labelPosition">[1641.13 156.05 199.20 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">8</P>
+                        
+                <P Name="intersection">[2 1.00 0.02 0.69 1540.93 179.67 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">16</P>
+                        
+                <P Name="intersection">[4 -1.00 -0.02 0.75 1942.27 189.01 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1741.60 184.34]</P>
+                  
+            <P Name="dataLimits">[1538.53 1944.67 177.27 191.41]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="7">
+                  
+            <P Name="labelString"/>
+                  
+            <P Name="labelPosition">[756.60 242.33 30.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">4</P>
+                        
+                <P Name="intersection">[2 1.00 0.00 0.50 570.93 240.33 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">6</P>
+                        
+                <P Name="intersection">[4 -1.00 -0.00 0.00 972.27 240.33 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[771.60 240.33]</P>
+                  
+            <P Name="dataLimits">[568.53 974.67 237.93 242.73]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="24">
+                  
+            <P Name="labelString"/>
+                  
+            <P Name="labelPosition">[2281.33 292.92 30.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">20</P>
+                        
+                <P Name="intersection">[2 1.00 0.00 0.00 2025.93 317.69 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">21</P>
+                        
+                <P Name="intersection">[4 -1.00 -0.00 0.00 2566.60 320.30 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2296.27 319.00]</P>
+                  
+            <P Name="dataLimits">[2023.53 2569.00 315.29 322.70]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">2</P>
+                
+        </transition>
+            
+        <transition SSID="23">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&gt;1&amp;&amp;EvpTemp&lt;=3]</P>
+                  
+            <P Name="labelPosition">[2112.70 209.34 278.40 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">20</P>
+                        
+                <P Name="intersection">[2 0.98 -0.22 0.00 2025.77 316.15 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">18</P>
+                        
+                <P Name="intersection">[3 -0.98 0.22 0.00 2496.93 212.00 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2261.35 264.08]</P>
+                  
+            <P Name="dataLimits">[2023.37 2499.33 209.60 318.55]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="9">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&gt;8]</P>
+                  
+            <P Name="labelPosition">[1089.36 191.89 192.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">6</P>
+                        
+                <P Name="intersection">[2 1.00 -0.07 0.00 986.25 239.81 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">8</P>
+                        
+                <P Name="intersection">[3 -1.00 0.07 0.00 1387.60 210.00 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[1186.93 224.91]</P>
+                  
+            <P Name="dataLimits">[983.85 1390.00 207.60 242.21]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="25">
+                  
+            <P Name="labelString">[EASEn_Cmd==0||EvpTemp&lt;1]</P>
+                  
+            <P Name="labelPosition">[2713.14 224.63 192.00 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">21</P>
+                        
+                <P Name="intersection">[2 0.98 -0.21 0.00 2580.45 318.89 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">19</P>
+                        
+                <P Name="intersection">[3 -0.98 0.21 0.00 3051.60 219.91 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2816.02 269.40]</P>
+                  
+            <P Name="dataLimits">[2578.05 3054.00 217.51 321.29]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="28">
+                  
+            <P Name="labelString">[EASEn_Cmd==0||EvpTemp&lt;=1]</P>
+                  
+            <P Name="labelPosition">[2751.33 127.00 199.20 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">18</P>
+                        
+                <P Name="intersection">[2 1.00 -0.00 0.28 2650.26 153.00 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">19</P>
+                        
+                <P Name="intersection">[4 -1.00 0.00 0.32 3051.60 153.00 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2850.93 153.00]</P>
+                  
+            <P Name="dataLimits">[2647.86 3054.00 150.60 155.40]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <transition SSID="31">
+                  
+            <P Name="labelString">[EASEn_Cmd==1&amp;&amp;EvpTemp&gt;=3]</P>
+                  
+            <P Name="labelPosition">[2749.35 163.14 199.20 24.00]</P>
+                  
+            <P Name="fontSize">12</P>
+                  
+            <src>
+                        
+                <P Name="SSID">19</P>
+                        
+                <P Name="intersection">[4 -1.00 0.00 0.68 3051.60 189.00 0 0]</P>
+                      
+            </src>
+                  
+            <dst>
+                        
+                <P Name="SSID">18</P>
+                        
+                <P Name="intersection">[2 1.00 -0.00 0.72 2650.26 189.00 0 0]</P>
+                      
+            </dst>
+                  
+            <P Name="midPoint">[2850.93 189.00]</P>
+                  
+            <P Name="dataLimits">[2647.86 3054.00 186.60 191.40]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="drawStyle">SMART</P>
+                  
+            <slide>
+                        
+                <P Name="sticky">BOTH_STICK</P>
+                      
+            </slide>
+                  
+            <P Name="executionOrder">1</P>
+                
+        </transition>
+            
+        <junction SSID="32">
+                  
+            <P Name="position">[2018.93 27.00 7.00]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">CONNECTIVE_JUNCTION</P>
+                
+        </junction>
+            
+        <junction SSID="14">
+                  
+            <P Name="position">[1464.27 317.66 7.00]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">CONNECTIVE_JUNCTION</P>
+                
+        </junction>
+            
+        <junction SSID="20">
+                  
+            <P Name="position">[2018.93 317.66 7.00]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">CONNECTIVE_JUNCTION</P>
+                
+        </junction>
+            
+        <junction SSID="6">
+                  
+            <P Name="position">[979.27 240.33 7.00]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">CONNECTIVE_JUNCTION</P>
+                
+        </junction>
+            
+        <junction SSID="21">
+                  
+            <P Name="position">[2573.60 320.33 7.00]</P>
+                  
+            <P Name="subviewer">41</P>
+                  
+            <P Name="type">CONNECTIVE_JUNCTION</P>
+                
+        </junction>
+          
+    </Children>
+    
+</chart>
